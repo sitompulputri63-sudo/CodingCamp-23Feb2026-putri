@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>InaraTech - Company Profile</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="logo">
+            <div class="logo-icon">IT</div>
+            <span>InaraTech</span>
+        </div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#profile">Our Profile</a></li>
+            <li><a href="#contact">Message Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="banner">
+        <h1>Hi <span id="username">Guest</span>, Welcome To InaraTech</h1>
+        <p>Your trusted partner in digital innovation</p>
+    </section>
+
+    <!-- Profile Section -->
+    <section id="profile" class="profile">
+        <h2>Our Profile</h2>
+
+        <div class="profile-text-only">
+            <h3>About InaraTech</h3>
+            <p>
+            InaraTech is a modern technology company specializing in digital innovation, 
+            web development, and smart system solutions. We focus on building scalable, 
+            secure, and user-friendly platforms that empower businesses to grow in the digital era.
+            </p>
+
+            <p>
+            With a passionate team of developers and designers, we transform ideas into 
+            impactful digital products. Our commitment is to deliver high-quality solutions 
+            that combine creativity, technology, and strategy.
+            </p>
+        </div>
+
+        <div class="vision-mission">
+            <div>
+                <h3>Vision</h3>
+                <p>To become a leading digital innovation company worldwide.</p>
+            </div>
+
+            <div>
+                <h3>Mission</h3>
+                <p>Deliver high quality software solutions and create sustainable value through technology.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Us -->
+    <section id="contact" class="contact">
+        <h2>Message Us</h2>
+
+        <form id="messageForm">
+            <input type="text" id="name" placeholder="Your Name">
+            <input type="email" id="email" placeholder="Your Email">
+            <input type="date" id="birthdate">
+
+            <select id="gender">
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+            </select>
+
+            <input type="text" id="phone" placeholder="Your Phone Number">
+            <textarea id="message" placeholder="Your Message"></textarea>
+            <button type="submit">Submit</button>
+        </form>
+
+        <div class="result" id="result"></div>
+    </section>
+
+    <footer>
+        <p>Created by Putri Afrilda Sitompul</p>
+    </footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

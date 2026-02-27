@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background: linear-gradient(90deg, #4e73df, #1cc88a);
+    color: white;
+    align-items: center;
+}
+
+nav .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-text {
+    font-size: 22px;
+    font-weight: bold;
+    background: linear-gradient(90deg, #ffffff, #ffd700);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffd700;
+}
+
+/* Banner */
+.banner {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.banner h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.banner span {
+    color: #ffd700;
+}
+
+/* Profile */
+.profile {
+    padding: 70px 50px;
+    text-align: center;
+}
+
+.profile h2 {
+    margin-bottom: 20px;
+    color: #4e73df;
+}
+
+.profile-text-only {
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.profile-text-only h3 {
+    color: #4e73df;
+    margin-bottom: 15px;
+}
+
+.profile-text-only p {
+    margin-bottom: 15px;
+}
+
+/* Vision Mission */
+.vision-mission {
+    display: flex;
+    gap: 20px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.vision-mission div {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.vision-mission div:hover {
+    transform: translateY(-8px);
+}
+
+/* Contact */
+.contact {
+    padding: 70px 50px;
+    background: #e9f1ff;
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 20px;
+    color: #4e73df;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: auto;
+}
+
+form input,
+form textarea,
+form select {
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+form input:focus,
+form textarea:focus,
+form select:focus {
+    border-color: #4e73df;;
+}
+
+form button {
+    padding: 10px;
+    background: linear-gradient(90deg, #2beee4, #1cc88a);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+form button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+.result {
+    margin-top: 20px;
+    text-align: left;
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0fa5eb;
+    color: white;
+    margin-top: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .vision-mission {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    .banner h1 {
+        font-size: 24px;
+    }
+}
